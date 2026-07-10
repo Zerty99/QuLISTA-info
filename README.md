@@ -25,6 +25,22 @@ The system is intended to support:
 - operational imports with credential redaction;
 - audit-friendly project provenance.
 
+## Screenshots
+
+The screenshots below show a demo/sanitized interface. They do not include customer data, activation keys, private source code, or real operational tokens.
+
+### Blocked Quadrants Overview
+
+![QuLISTA blocked quadrants overview](assets/qulista-blocked-overview.png)
+
+### PTL Dashboard
+
+![QuLISTA PTL dashboard](assets/qulista-ptl-dashboard.png)
+
+### Assignment Workflow
+
+![QuLISTA assignment workflow](assets/qulista-assignment-workflow.png)
+
 ## License Model
 
 QuLISTA is not open-source software.
